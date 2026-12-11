@@ -1,0 +1,6 @@
+{
+  "name": "아케이드 두더지 잡기",
+  "description": "닉네임으로 즐기는 30초 아케이드 레트로 두더지 잡기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
